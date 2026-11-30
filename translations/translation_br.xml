@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="pwr_hud_dirt" text="Sujeira restante: %d%%" />
+		<text name="pwr_hud_repaint" text="Repintura necessária: %d%%" />
+		<text name="pwr_hud_size" text="tamanho %.1fx" />
+	</texts>
+</l10n>

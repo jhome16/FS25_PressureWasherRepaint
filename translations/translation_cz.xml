@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="pwr_hud_dirt" text="Zbývající špína: %d%%" />
+		<text name="pwr_hud_repaint" text="Nutné lakování: %d%%" />
+		<text name="pwr_hud_size" text="velikost %.1fx" />
+	</texts>
+</l10n>

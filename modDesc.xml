@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="116">
+
+    <author>jhome</author>
+    <version>1.4.0.0</version>
+    <title>
+        <en>Pressure Washer Repaint</en>
+        <de>Hochdruckreiniger-Lackierung</de>
+        <fr>Peinture Au Nettoyeur Haute Pression</fr>
+        <es>Repintado con Hidrolimpiadora</es>
+        <it>Riverniciatura con Idropulitrice</it>
+        <pl>Lakierowanie Myjką Ciśnieniową</pl>
+        <cz>Lakování Tlakovým Čističem</cz>
+        <ru>Покраска Мойкой Высокого Давления</ru>
+        <br>Repintura com Lavadora de Alta Pressão</br>
+        <nl>Overspuiten met Hogedrukreiniger</nl>
+        <tr>Basınçlı Yıkayıcı ile Boya Yenileme</tr>
+    </title>
+
+    <description>
+<en><![CDATA[
+Pressure Washer Repaint.
+The hand-held pressure washer now restores a vehicle's paint while it washes off the dirt, so one pass with the lance leaves equipment clean and looking new.
+
+- Spraying a vehicle or implement removes scratches and paint wear as well as dirt.
+- A HUD appears while you spray, showing the vehicle's name and size, how much dirt is left and how much repaint is still needed.
+- Wash and repaint time depends on the size of the equipment: a weight takes a few seconds, a mid-size tractor about 30 seconds, a combine over a minute.
+- The hose reaches twice as far as default, so you can walk further from the washer.
+- Repainting is free by default. Mechanical damage still needs a repair at the workshop.
+- Works with base game and mod vehicles, and in multiplayer.
+
+Settings such as repaint time, cost, size scaling, hose reach and HUD position can be changed at the top of scripts/PressureWasherRepaint.lua.
+]]></en>
+<de><![CDATA[
+Hochdruckreiniger-Lackierung.
+Der Hochdruckreiniger stellt beim Waschen jetzt auch den Lack eines Fahrzeugs wieder her, sodass Maschinen nach einem Durchgang mit der Lanze sauber sind und wie neu aussehen.
+
+- Beim Abspritzen eines Fahrzeugs oder Anbaugeräts werden neben dem Schmutz auch Kratzer und Lackverschleiß entfernt.
+- Während des Spritzens erscheint eine Anzeige mit Name und Größe des Fahrzeugs, dem verbleibenden Schmutz und der noch nötigen Lackierung.
+- Die Wasch- und Lackierzeit hängt von der Größe der Maschine ab: ein Gewicht dauert wenige Sekunden, ein mittelgroßer Traktor etwa 30 Sekunden, ein Mähdrescher über eine Minute.
+- Der Schlauch reicht doppelt so weit wie normal, sodass man sich weiter vom Reiniger entfernen kann.
+- Das Lackieren ist standardmäßig kostenlos. Mechanische Schäden müssen weiterhin in der Werkstatt repariert werden.
+- Funktioniert mit Fahrzeugen aus dem Grundspiel und aus Mods sowie im Mehrspielermodus.
+
+Einstellungen wie Lackierzeit, Kosten, Größenanpassung, Schlauchreichweite und Position der Anzeige lassen sich oben in scripts/PressureWasherRepaint.lua ändern.
+]]></de>
+<fr><![CDATA[
+Peinture au nettoyeur haute pression.
+Le nettoyeur haute pression restaure désormais la peinture d'un véhicule tout en enlevant la saleté : un seul passage avec la lance suffit pour que le matériel soit propre et comme neuf.
+
+- Arroser un véhicule ou un outil enlève les rayures et l'usure de la peinture en plus de la saleté.
+- Pendant le lavage, un affichage indique le nom et la taille du véhicule, la saleté restante et la peinture encore à refaire.
+- La durée du lavage et de la peinture dépend de la taille du matériel : quelques secondes pour une masse, environ 30 secondes pour un tracteur moyen, plus d'une minute pour une moissonneuse-batteuse.
+- Le tuyau porte deux fois plus loin que par défaut, vous pouvez donc vous éloigner davantage du nettoyeur.
+- La peinture est gratuite par défaut. Les dégâts mécaniques doivent toujours être réparés à l'atelier.
+- Fonctionne avec les véhicules du jeu de base et des mods, ainsi qu'en multijoueur.
+
+Les réglages comme la durée de peinture, le coût, l'adaptation à la taille, la portée du tuyau et la position de l'affichage se modifient en haut de scripts/PressureWasherRepaint.lua.
+]]></fr>
+<es><![CDATA[
+Repintado con hidrolimpiadora.
+La hidrolimpiadora ahora restaura la pintura de un vehículo mientras quita la suciedad, así que una pasada con la lanza deja la maquinaria limpia y como nueva.
+
+- Al rociar un vehículo o apero se eliminan los arañazos y el desgaste de la pintura además de la suciedad.
+- Mientras rocías aparece un indicador con el nombre y el tamaño del vehículo, la suciedad restante y el repintado que falta.
+- El tiempo de lavado y repintado depende del tamaño de la máquina: un contrapeso tarda unos segundos, un tractor mediano unos 30 segundos y una cosechadora más de un minuto.
+- La manguera llega el doble de lejos que por defecto, así que puedes alejarte más de la hidrolimpiadora.
+- El repintado es gratis por defecto. Los daños mecánicos se siguen reparando en el taller.
+- Funciona con vehículos del juego base y de mods, y en multijugador.
+
+Los ajustes como el tiempo de repintado, el coste, la escala por tamaño, el alcance de la manguera y la posición del indicador se pueden cambiar al principio de scripts/PressureWasherRepaint.lua.
+]]></es>
+<it><![CDATA[
+Riverniciatura con idropulitrice.
+L'idropulitrice ora ripristina la vernice di un veicolo mentre rimuove lo sporco: basta una passata con la lancia perché i mezzi tornino puliti e come nuovi.
+
+- Spruzzando un veicolo o un attrezzo si eliminano graffi e usura della vernice oltre allo sporco.
+- Durante il lavaggio compare un indicatore con il nome e le dimensioni del veicolo, lo sporco rimanente e la riverniciatura ancora necessaria.
+- Il tempo di lavaggio e riverniciatura dipende dalle dimensioni del mezzo: una zavorra richiede pochi secondi, un trattore medio circa 30 secondi, una mietitrebbia più di un minuto.
+- Il tubo arriva due volte più lontano del normale, così puoi allontanarti di più dall'idropulitrice.
+- La riverniciatura è gratuita per impostazione predefinita. I danni meccanici vanno comunque riparati in officina.
+- Funziona con i veicoli del gioco base e delle mod, anche in multigiocatore.
+
+Le impostazioni come tempo di riverniciatura, costo, scala in base alle dimensioni, portata del tubo e posizione dell'indicatore si possono modificare all'inizio di scripts/PressureWasherRepaint.lua.
+]]></it>
+<pl><![CDATA[
+Lakierowanie myjką ciśnieniową.
+Myjka ciśnieniowa podczas mycia przywraca teraz także lakier pojazdu, więc jedno przejście lancą sprawia, że sprzęt jest czysty i wygląda jak nowy.
+
+- Spryskiwanie pojazdu lub maszyny usuwa nie tylko brud, ale też rysy i zużycie lakieru.
+- Podczas mycia wyświetla się wskaźnik z nazwą i rozmiarem pojazdu, pozostałym brudem i lakierowaniem, które jeszcze zostało.
+- Czas mycia i lakierowania zależy od rozmiaru sprzętu: obciążnik zajmuje kilka sekund, średni ciągnik około 30 sekund, kombajn ponad minutę.
+- Wąż sięga dwa razy dalej niż domyślnie, więc można odejść dalej od myjki.
+- Lakierowanie jest domyślnie darmowe. Uszkodzenia mechaniczne nadal trzeba naprawiać w warsztacie.
+- Działa z pojazdami z gry podstawowej i z modów, także w trybie wieloosobowym.
+
+Ustawienia, takie jak czas lakierowania, koszt, skalowanie według rozmiaru, zasięg węża i położenie wskaźnika, można zmienić na początku pliku scripts/PressureWasherRepaint.lua.
+]]></pl>
+<cz><![CDATA[
+Lakování tlakovým čističem.
+Tlakový čistič nyní při mytí obnovuje i lak vozidla, takže po jednom přejetí pistolí je technika čistá a vypadá jako nová.
+
+- Postřik vozidla nebo nářadí odstraní kromě špíny i škrábance a opotřebení laku.
+- Během mytí se zobrazí ukazatel s názvem a velikostí vozidla, zbývající špínou a lakováním, které je ještě potřeba.
+- Doba mytí a lakování závisí na velikosti stroje: závaží trvá pár sekund, středně velký traktor asi 30 sekund, kombajn přes minutu.
+- Hadice dosáhne dvakrát dál než ve výchozím nastavení, takže se můžete od čističe vzdálit víc.
+- Lakování je ve výchozím nastavení zdarma. Mechanická poškození je stále nutné opravit v dílně.
+- Funguje s vozidly ze základní hry i z modů a také v multiplayeru.
+
+Nastavení jako doba lakování, cena, přizpůsobení velikosti, dosah hadice a poloha ukazatele lze změnit na začátku souboru scripts/PressureWasherRepaint.lua.
+]]></cz>
+<ru><![CDATA[
+Покраска мойкой высокого давления.
+Мойка высокого давления теперь восстанавливает краску техники одновременно со смыванием грязи, так что после одного прохода пистолетом машина становится чистой и выглядит как новая.
+
+- При мойке техники или агрегата убираются не только грязь, но и царапины и износ краски.
+- Во время мойки появляется индикатор с названием и размером техники, оставшейся грязью и необходимой покраской.
+- Время мойки и покраски зависит от размера техники: противовес занимает несколько секунд, средний трактор около 30 секунд, комбайн больше минуты.
+- Шланг достаёт в два раза дальше обычного, поэтому можно отходить от мойки дальше.
+- Покраска по умолчанию бесплатна. Механические повреждения по-прежнему ремонтируются в мастерской.
+- Работает с техникой из базовой игры и из модов, а также в мультиплеере.
+
+Настройки, такие как время покраски, стоимость, учёт размера, длина шланга и положение индикатора, можно изменить в начале файла scripts/PressureWasherRepaint.lua.
+]]></ru>
+<br><![CDATA[
+Repintura com lavadora de alta pressão.
+A lavadora de alta pressão agora restaura a pintura de um veículo enquanto remove a sujeira, então uma passada com a lança deixa o equipamento limpo e com cara de novo.
+
+- Jatear um veículo ou implemento remove riscos e desgaste da pintura, além da sujeira.
+- Durante a lavagem aparece um indicador com o nome e o tamanho do veículo, a sujeira restante e quanto ainda falta repintar.
+- O tempo de lavagem e repintura depende do tamanho do equipamento: um contrapeso leva poucos segundos, um trator médio cerca de 30 segundos e uma colheitadeira mais de um minuto.
+- A mangueira alcança o dobro da distância padrão, então você pode se afastar mais da lavadora.
+- A repintura é gratuita por padrão. Danos mecânicos ainda precisam ser reparados na oficina.
+- Funciona com veículos do jogo base e de mods, e no multijogador.
+
+Ajustes como tempo de repintura, custo, escala por tamanho, alcance da mangueira e posição do indicador podem ser alterados no início de scripts/PressureWasherRepaint.lua.
+]]></br>
+<nl><![CDATA[
+Overspuiten met hogedrukreiniger.
+De hogedrukreiniger herstelt nu ook de lak van een voertuig terwijl het vuil eraf gaat, zodat materieel na één keer spuiten met de lans schoon is en er als nieuw uitziet.
+
+- Een voertuig of werktuig afspuiten verwijdert naast vuil ook krassen en lakslijtage.
+- Tijdens het spuiten verschijnt een weergave met de naam en grootte van het voertuig, het resterende vuil en hoeveel overspuiten nog nodig is.
+- De was- en spuittijd hangt af van de grootte van het materieel: een gewicht duurt een paar seconden, een middelgrote trekker ongeveer 30 seconden, een maaidorser meer dan een minuut.
+- De slang reikt twee keer zo ver als standaard, zodat je verder van de reiniger kunt lopen.
+- Overspuiten is standaard gratis. Mechanische schade moet nog steeds in de werkplaats worden gerepareerd.
+- Werkt met voertuigen uit het basisspel en uit mods, ook in multiplayer.
+
+Instellingen zoals spuittijd, kosten, schaal naar grootte, bereik van de slang en positie van de weergave zijn aan te passen bovenaan scripts/PressureWasherRepaint.lua.
+]]></nl>
+<tr><![CDATA[
+Basınçlı yıkayıcı ile boya yenileme.
+Basınçlı yıkayıcı artık kiri temizlerken aracın boyasını da yeniliyor; lansla tek bir geçiş, ekipmanı temiz ve yeni gibi bırakır.
+
+- Bir aracı veya ekipmanı yıkamak kirin yanı sıra çizikleri ve boya aşınmasını da giderir.
+- Yıkama sırasında aracın adını ve boyutunu, kalan kiri ve gereken boya miktarını gösteren bir gösterge açılır.
+- Yıkama ve boya süresi ekipmanın boyutuna bağlıdır: bir ağırlık birkaç saniye, orta boy bir traktör yaklaşık 30 saniye, bir biçerdöver bir dakikadan fazla sürer.
+- Hortum varsayılanın iki katı uzağa ulaşır, böylece yıkayıcıdan daha uzağa gidebilirsiniz.
+- Boya yenileme varsayılan olarak ücretsizdir. Mekanik hasarlar yine atölyede onarılmalıdır.
+- Ana oyundaki ve modlardaki araçlarla, çok oyunculu modda da çalışır.
+
+Boya süresi, maliyet, boyuta göre ölçekleme, hortum menzili ve gösterge konumu gibi ayarlar scripts/PressureWasherRepaint.lua dosyasının başında değiştirilebilir.
+]]></tr>
+    </description>
+
+    <l10n filenamePrefix="translations/translation"/>
+    <iconFilename>icon_PressureWasherRepaint.dds</iconFilename>
+    <multiplayer supported="true" />
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/PressureWasherRepaint.lua" />
+    </extraSourceFiles>
+
+</modDesc>
