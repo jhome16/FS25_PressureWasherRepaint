@@ -24,6 +24,7 @@ The settings are at the top of `scripts/PressureWasherRepaint.lua`. After changi
 - `COST_FACTOR` (0): share of the workshop repaint price to charge. 0 is free, 1 is the workshop price.
 - `REQUIRE_CLEAN` (false): only repaint once the dirt is almost gone.
 - `SIZE_AFFECTS_REPAINT` / `SIZE_AFFECTS_DIRT` (true): scale repaint and wash time by the size of the equipment.
+- `WASH_SPEED_MULTIPLIER` (1): how fast dirt washes off, without changing repaint. 2 is twice as fast, 0.5 takes twice as long.
 - `REFERENCE_AREA` (70): surface area in m2 that counts as normal speed.
 - `SIZE_MIN_FACTOR` / `SIZE_MAX_FACTOR` (0.15 / 4): shortest and longest time, as a multiple of normal.
 - `HOSE_REACH_MULTIPLIER` (2): how far you can walk from the washer, compared with default.

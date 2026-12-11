@@ -27,6 +27,10 @@ PressureWasherRepaint.REPAINT_SECONDS = 30
 -- and height in metres, compared with REFERENCE_AREA.
 PressureWasherRepaint.SIZE_AFFECTS_REPAINT = true
 PressureWasherRepaint.SIZE_AFFECTS_DIRT = true
+
+-- How fast dirt washes off, on top of the size scaling. Does not change repaint.
+-- 1 = normal, 2 = twice as fast, 0.5 = takes twice as long.
+PressureWasherRepaint.WASH_SPEED_MULTIPLIER = 1
 PressureWasherRepaint.REFERENCE_AREA = 70     -- m2, roughly a mid-size tractor (2.5 x 5 x 3 m)
 PressureWasherRepaint.SIZE_MIN_FACTOR = 0.15  -- quickest a small item can be (0.15 = 15% of normal time)
 PressureWasherRepaint.SIZE_MAX_FACTOR = 4     -- slowest a huge item can be (4 = four times normal time)
@@ -186,13 +190,19 @@ function PressureWasherRepaint.getSizeFactor(vehicle)
 end
 
 -- Wraps the base game lance update. While the game washes the targeted vehicle
--- this frame, that vehicle's wash duration is temporarily scaled by its size,
--- then put back exactly as it was.
+-- this frame, that vehicle's wash duration is temporarily scaled by its size
+-- and by WASH_SPEED_MULTIPLIER, then put back exactly as it was.
 function PressureWasherRepaint.onLanceUpdateWrapped(lance, superFunc, dt)
     local vehicle = nil
     local spec = lance.spec_highPressureWasherLance
 
-    if PressureWasherRepaint.SIZE_AFFECTS_DIRT and lance.isServer and spec ~= nil
+    local speed = PressureWasherRepaint.WASH_SPEED_MULTIPLIER
+    if type(speed) ~= "number" or speed <= 0 then
+        speed = 1
+    end
+    local scaleDirt = PressureWasherRepaint.SIZE_AFFECTS_DIRT or speed ~= 1
+
+    if scaleDirt and lance.isServer and spec ~= nil
         and spec.isActivated and spec.targetedVehicleId ~= nil then
         vehicle = NetworkUtil.getObject(spec.targetedVehicleId)
         if vehicle ~= nil and vehicle.getWashDuration == nil then
@@ -205,7 +215,10 @@ function PressureWasherRepaint.onLanceUpdateWrapped(lance, superFunc, dt)
     else
         local ownFunc = rawget(vehicle, "getWashDuration")
         local baseFunc = vehicle.getWashDuration
-        local factor = PressureWasherRepaint.getSizeFactor(vehicle)
+        local factor = 1 / speed
+        if PressureWasherRepaint.SIZE_AFFECTS_DIRT then
+            factor = factor * PressureWasherRepaint.getSizeFactor(vehicle)
+        end
 
         vehicle.getWashDuration = function(self, ...)
             return baseFunc(self, ...) * factor
